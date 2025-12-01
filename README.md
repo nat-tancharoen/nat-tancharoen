@@ -1,11 +1,6 @@
 ## Hi there 👋
 I’m a data-driven thinker transitioning into the world of Data Analytics and Business Intelligence. My background in real estate, hospitality leadership, and customer-focused operations has shaped the way I analyze trends, optimize performance, and turn raw information into decisions that matter. I love transforming messy data into clear dashboards, stories, and solutions.
 
-⚡ Fun fact: 
-1. I love Rain. It makes me calm, reflect, and feel like myself.
-2. I’m an analytical thinker and a creative soul.
-3. I have 5 pets and love all kinds of animals.
-
 🤝 Open to Collaboration
 
 I’m actively seeking opportunities to work on outsourcing projects, freelance analytics, BI dashboards, and real-world data problems.
